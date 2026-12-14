@@ -1,18 +1,5 @@
-<h1 align="center">Shisones</h1>
+I build offensive security tooling, mainly C2 frameworks, Windows internals and loader research, and proof-of-concept exploits for disclosed CVEs. On the side, I mess around with reverse engineering and game cheats whenever something interesting catches my eye. Most of my work ranges from low-level memory and protocol tooling to standalone exploit PoCs and the occasional Linux/desktop utility.
 
-<h3 align="center">C2 Development · Windows Malware · Exploit Development</h3>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Focus-C2_%26_Malware-8B0000?style=flat-square" alt="Focus: C2 and Malware" />
-  <img src="https://img.shields.io/badge/Arch_Linux-1793D1?style=flat-square&logo=archlinux&logoColor=white" alt="Arch Linux" />
-  <img src="https://img.shields.io/badge/Neovim-57A143?style=flat-square&logo=neovim&logoColor=white" alt="Neovim" />
-  <img src="https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white" alt="Rust" />
-  <img src="https://img.shields.io/badge/C-00599C?style=flat-square&logo=c&logoColor=white" alt="C" />
-  <img src="https://img.shields.io/badge/Windows-0078D6?style=flat-square&logo=windows&logoColor=white" alt="Windows" />
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/Burp_Suite-FF6633?style=flat-square&logo=burpsuite&logoColor=white" alt="Burp Suite" />
-</p>
-
-<p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Shisones&theme=github_dark" alt="Shisones GitHub profile summary" />
-</p>
+  Focus     : Offensive Security, Evasion Engineering, Malware Development. 
+  Research  : Windows Internals, Syscalls, Loaders, Stub Hooking.
+  Languages : Rust, C++, C, Python.
