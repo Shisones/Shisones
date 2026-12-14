@@ -1,6 +1,3 @@
-I build offensive security tools, mostly C2 frameworks, Windows loaders, and PoCs for known CVEs. Also mess around with reverse engineering and game cheats on the side, plus the occasional Linux tooling and rice.
+Offensive Security Engineer working in Rust, C/C++, and Python. Primary focus is Windows malware development, C2 infrastructure, and exploit development, with public repositories covering disclosed CVE PoCs, binary analysis, and Linux desktop utilities.
 
-Focus : Offensive Security, Evasion Engineering, Malware Development<br>
-Research : Windows Internals, Syscalls, Loaders, Stub Hooking<br>
-Languages : Rust, C++, C, Python<br>
-Certs : CRTA, CPIA, CNSP, MCRTA
+Creator of Koschei C2
